@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/DicsoveryService/DicsoveryService.iml" filepath="$PROJECT_DIR$/DicsoveryService/DicsoveryService.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java_HomeworkSpring_Sem9_Microservice.iml" filepath="$PROJECT_DIR$/.idea/Java_HomeworkSpring_Sem9_Microservice.iml" />
+    </modules>
+  </component>
+</project>
